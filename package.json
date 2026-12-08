@@ -1,0 +1,15 @@
+{
+  "name": "antonenko-kt3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "dependencies": {
+    "@fastify/formbody": "^8.0.0",
+    "@fastify/static": "^8.0.0",
+    "@fastify/view": "^11.0.0",
+    "fastify": "^5.0.0",
+    "pug": "^3.0.4"
+  }
+}

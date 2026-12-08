@@ -1,0 +1,17 @@
+extends layout
+
+block content
+  p: a(href='/users/create') Создать пользователя
+  if users.length
+    ul.users
+      each user in users
+        li
+          h2= user.name
+          p= user.email
+          div.actions
+            a(href=`/users/${user.id}/edit` aria-label=`Редактировать: ${user.name}`) Редактировать
+            form(method='post' action=`/users/${user.id}/delete` aria-label=`Удалить: ${user.name}`)
+              input(type='hidden' name='csrf' value=csrf)
+              button(type='submit') Удалить
+  else
+    p Пользователей пока нет.
